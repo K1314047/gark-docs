@@ -113,6 +113,7 @@ items:[
 {text:"Chrome 多开隔离账号",link:"/guide/chrome-multi-instance"},
 {text:"NAT VPS 打造高性价比节点",link:"/guide/nat-vps-node"},
 {text:"纯 IPv6 VPS 部署 sing-box（WARP + hysteria2）",link:"/guide/ipv6-vps-singbox"},
+{text:"每月约4元：阿里云东京 VPS 搭建",link:"/guide/aliyun-tokyo-vps"},
 {text:"查询电脑 IP 地址",link:"/guide/win10-ip"}
 ]
 }
